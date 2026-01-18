@@ -18,7 +18,7 @@ A modern, feature-rich gaming platform application built with React. Discover, d
 
 ## 🚀 Demo
 
-[Live Demo](#) | [Screenshots](#screenshots)
+<img width="768" height="1482" alt="image" src="https://github.com/user-attachments/assets/2209f79c-a8b3-49f3-8759-b79644a1789d" />
 
 ## 📸 Screenshots
 
