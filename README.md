@@ -150,10 +150,6 @@ Contributions are welcome! Please follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👥 Authors
-
-- **Your Name** - [GitHub Profile](https://github.com/yourusername)
-
 ## 🙏 Acknowledgments
 
 - Icons by [Lucide](https://lucide.dev/)
